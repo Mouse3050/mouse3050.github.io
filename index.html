@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Únete por Telegram</title>
+<meta name="description" content="Entra gratis a nuestro grupo de Telegram en un toque.">
+<meta name="theme-color" content="#1c93e3">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#eaf5fd;color:#0f2a3d;min-height:100vh;display:flex;justify-content:center}
+.app{width:100%;max-width:420px;min-height:100vh;display:flex;flex-direction:column}
+.hero{background:linear-gradient(180deg,#37aee2,#1c8ad8);color:#fff;padding:22px 20px 58px;border-radius:0 0 34px 34px;text-align:center;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
+.hero:before{width:220px;height:220px;top:-90px;right:-70px}.hero:after{width:140px;height:140px;bottom:-60px;left:-40px}
+.logo{width:74px;height:74px;margin:0 auto 10px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,40,80,.25);position:relative;z-index:1}
+.logo svg{width:40px;height:40px;animation:fly 2.4s ease-in-out infinite}
+@keyframes fly{50%{transform:translate(3px,-4px) rotate(-6deg)}}
+.tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.12em;background:rgba(255,255,255,.2);padding:4px 10px;border-radius:999px;margin-bottom:8px;position:relative;z-index:1}
+h1{font-size:25px;line-height:1.15;font-weight:900;position:relative;z-index:1}
+.hero p{font-size:14.5px;opacity:.92;margin-top:6px;position:relative;z-index:1}
+.card{background:#fff;margin:-40px 16px 0;border-radius:22px;padding:16px;box-shadow:0 12px 30px rgba(20,80,130,.14);position:relative;z-index:2}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;background:#229ed9;color:#fff;text-decoration:none;font-weight:900;font-size:18px;padding:17px;border-radius:16px;box-shadow:0 6px 0 #167bb0;animation:pop 1.8s ease-in-out infinite}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #167bb0}
+.btn svg{width:24px;height:24px}
+@keyframes pop{50%{transform:scale(1.03)}}
+.meta{display:flex;justify-content:center;gap:14px;margin-top:11px;font-size:12.5px;font-weight:700;color:#4a6a80}
+.warn{display:none;margin:12px 16px 0;background:#fff4d6;border:1.5px solid #ffcf4d;border-radius:16px;padding:11px 13px;font-size:13.5px;line-height:1.4;font-weight:600}
+.warn.on{display:block}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 16px 0}
+.box{background:#fff;border-radius:18px;padding:13px 12px;box-shadow:0 4px 14px rgba(20,80,130,.08)}
+.box h2{font-size:13.5px;font-weight:900;margin-bottom:8px;display:flex;align-items:center;gap:6px}
+.box ol{list-style:none;counter-reset:n}
+.box li{counter-increment:n;display:flex;gap:7px;font-size:12.5px;line-height:1.35;margin-bottom:6px;color:#2c4b60}
+.box li:before{content:counter(n);flex-shrink:0;width:18px;height:18px;border-radius:50%;background:#e3f2fc;color:#1c8ad8;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.k{background:#0f2a3d;color:#fff;border-radius:5px;padding:0 4px;font-weight:900}
+.store{display:flex;align-items:center;gap:7px;text-decoration:none;color:#0f2a3d;background:#f1f7fc;border:1.5px solid #d4e7f5;border-radius:11px;padding:7px 9px;margin-top:6px;font-size:12.5px;font-weight:800}
+.store.mine{border-color:#229ed9;background:#e3f2fc}
+.store svg{width:17px;height:17px;flex-shrink:0}
+.foot{display:flex;gap:10px;margin:12px 16px 20px}
+.foot a,.foot button{flex:1;text-align:center;font:inherit;font-size:13px;font-weight:800;color:#1c8ad8;background:transparent;border:1.5px dashed #9fcdee;border-radius:13px;padding:11px 6px;text-decoration:none;cursor:pointer}
+.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,90px);background:#0f2a3d;color:#fff;font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px;transition:transform .3s}
+.toast.on{transform:translate(-50%,0)}
+@media(max-width:350px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="hero">
+    <div class="logo"><svg viewBox="0 0 24 24"><path fill="#229ed9" d="M21.9 4.6 18.7 19.5c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.4 13.4 1.7 12c-1-.3-1-1 .2-1.5L20.6 3.3c.9-.3 1.6.2 1.3 1.3z"/></svg></div>
+    <span class="tag">GRUPO EN TELEGRAM</span>
+    <h1>Únete gratis a nuestro grupo</h1>
+    <p>Está en la app <b>Telegram</b>. Entras con un solo toque 👇</p>
+  </header>
+
+  <div class="card">
+    <a class="btn" href="https://t.me/cap2026_bot" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.6 18.7 19.5c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.4 13.4 1.7 12c-1-.3-1-1 .2-1.5L20.6 3.3c.9-.3 1.6.2 1.3 1.3z"/></svg>
+      UNIRME EN TELEGRAM
+    </a>
+    <div class="meta"><span>✅ Gratis</span><span>⚡ 1 toque</span><span>🔒 Seguro</span></div>
+  </div>
+
+  <div class="warn" id="warn">⚠️ Estás dentro de <b id="appn">TikTok</b>: toca <span class="k">···</span> arriba a la derecha → <b>Abrir en el navegador</b> y luego el botón azul.</div>
+
+  <div class="grid">
+    <div class="box">
+      <h2>📲 ¿De TikTok?</h2>
+      <ol>
+        <li><span>Toca <span class="k">···</span> arriba.</span></li>
+        <li><span><b>Abrir en el navegador</b>.</span></li>
+        <li><span>Botón azul y luego <b>Iniciar</b>.</span></li>
+      </ol>
+    </div>
+    <div class="box">
+      <h2>⬇️ ¿Sin Telegram?</h2>
+      <ol>
+        <li><span>Descárgalo gratis:</span></li>
+      </ol>
+      <a class="store" id="and" href="https://play.google.com/store/apps/details?id=org.telegram.messenger" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#34a853" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#fbbc04" d="m16.8 15.4-3.4-3.4 3.4-3.4 3.9 2.2c1.1.6 1.1 1.7 0 2.4z"/><path fill="#ea4335" d="M13.4 12 3.6 21.8c.3.2.8.2 1.3-.1l11.9-6.3z"/><path fill="#4285f4" d="M13.4 12 16.8 8.6 4.9 2.3c-.5-.3-1-.3-1.3-.1z"/></svg>Android</a>
+      <a class="store" id="ios" href="https://apps.apple.com/app/telegram-messenger/id686449807" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#0f2a3d" d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.8zM14.1 5.8c.6-.8 1.1-1.8 1-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.7 1 .1 2-.5 2.7-1.3z"/></svg>iPhone</a>
+      <ol style="margin-top:7px"><li><span>Regístrate y vuelve aquí.</span></li></ol>
+    </div>
+  </div>
+
+  <div class="foot">
+    <a href="tg://resolve?domain=cap2026_bot">Abrir en la app</a>
+    <button type="button" id="copy">🔗 Copiar link</button>
+  </div>
+</div>
+<div class="toast" id="toast">✅ Link copiado</div>
+<script>
+(function(){
+  var L="https://t.me/cap2026_bot",ua=navigator.userAgent||"";
+  var m=[[/musical_ly|BytedanceWebview|TikTok|trill/i,"TikTok"],[/Instagram/i,"Instagram"],[/FBAN|FBAV|FB_IAB/i,"Facebook"]];
+  for(var i=0;i<m.length;i++){if(m[i][0].test(ua)){document.getElementById("appn").textContent=m[i][1];document.getElementById("warn").classList.add("on");break}}
+  if(/android/i.test(ua))document.getElementById("and").classList.add("mine");else if(/iphone|ipad|ipod/i.test(ua))document.getElementById("ios").classList.add("mine");
+  var t=document.getElementById("toast");
+  document.getElementById("copy").addEventListener("click",function(){
+    function ok(){t.classList.add("on");setTimeout(function(){t.classList.remove("on")},1800)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(L).then(ok,fb)}else fb();
+    function fb(){var a=document.createElement("textarea");a.value=L;document.body.appendChild(a);a.select();try{document.execCommand("copy");ok()}catch(e){t.textContent=L;ok()}document.body.removeChild(a)}
+  });
+})();
+</script>
+</body>
+</html>
